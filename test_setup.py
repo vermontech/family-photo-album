@@ -69,3 +69,10 @@ def test_a_missing_or_empty_folder_keeps_the_list_there_was(tmp_path):
 def test_the_runner_wants_a_config_before_it_touches_photos(tmp_path):
     got = subprocess.run([sys.executable, str(ROOT / "album.py"), "basic"], env=os.environ | {"FAMILY_ALBUM_CONFIG": str(tmp_path / "none.toml")}, capture_output=True, text=True)
     assert got.returncode and "config.example.toml" in got.stderr
+
+
+def test_new_pictures_are_judged_before_their_faces_are_grouped():
+    """make_groups.py groups what an earlier run of it judged, so one order has to run it twice, with nothing after it but the questions."""
+    import album
+
+    assert [c[0].name for c in album.STEPS["look"]][-3:] == ["make_groups.py", "make_groups.py", "suggest.py"]

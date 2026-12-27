@@ -30,7 +30,8 @@ STEPS: dict[str, list[list]] = {
     "places": [[PIPE / "places.py", "--geonames", WORK / "geonames", "--work", WORK]],
     "dates": [[PIPE / "dates.py", "--tags"], [PIPE / "dates.py", "--doors"]],
     # embed first: the text reader, the turns and the walls all start from its vectors. Groups last, they use everything.
-    "look": [[ML / "embed.py"], [ML / "faces.py"], [ML / "turns.py"], [ML / "textscan.py"], [ML / "old_prints.py"], [ML / "make_groups.py"], [ML / "suggest.py"]],
+    # Groups twice: the first run judges the new pictures, the second groups the faces of the judged ones. Not judged = private.
+    "look": [[ML / "embed.py"], [ML / "faces.py"], [ML / "turns.py"], [ML / "textscan.py"], [ML / "old_prints.py"], [ML / "make_groups.py"], [ML / "make_groups.py"], [ML / "suggest.py"]],
     "build": [[PIPE / "build_site.py", *FILES, "--originals", "../Originals", "--originals", PHOTOS]],
 }
 ORDERS = {"basic": ["scan", "thumbs", "videos", "places", "dates", "build"], "faces": ["look", "dates", "build"]}
