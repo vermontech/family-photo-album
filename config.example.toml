@@ -1,0 +1,23 @@
+# Copy this file to config.toml and fill it in. config.toml is private: git ignores it.
+
+[library]
+photos = "/Volumes/PhotoDrive/Pictures"      # your photos. Only ever read, never changed
+work = "library/work"                        # what the passes learn (faces, names, places). Private
+site = "library/Family Photos"               # the finished album. A big library: put it on the photo drive
+timezone = "America/New_York"                # video clocks run in UTC; this is where the family lives
+never_write = []                             # drives no pass may ever write to, e.g. ["/Volumes/OldComputer"]
+
+# Everything below is optional: only for putting the album on another Mac.
+[family_mac]
+host = ""                                    # its name in your ~/.ssh/config, e.g. "family-mac"
+admin = ""                                   # the account you log in with there
+site = "/Users/Shared/Family Photos"         # the app looks here: change it in viewer/mac/main.swift and ship/install.sh too
+answers_backups = "/Users/Shared/Family Photos Backups"
+
+# The view-only page for relatives, on a private network (a VPN such as WireGuard). Never put it on the open internet.
+[web]
+folder = "/Users/Shared/Family Photos Web"
+address = "192.0.2.10"                       # the family Mac's address on that network
+port = 8480
+may_look = ["192.0.2.10", "192.0.2.20"]      # only these machines get an answer; include the family Mac itself
+names = ["family-mac", "localhost"]          # host names the page may be opened under

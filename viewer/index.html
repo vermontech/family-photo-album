@@ -1,0 +1,20 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Family Photos</title>
+<link rel="stylesheet" href="app/app.css">
+</head>
+<body>
+<header id="top" hidden></header>
+<main id="page"><p class="opening">Opening your photos</p></main>
+<div id="viewer" role="dialog" aria-label="Photo" hidden></div>
+<div id="panel" role="dialog" aria-modal="true" hidden></div>
+<div id="toast" role="status" hidden></div>
+<noscript>Turn on JavaScript in Safari's Security settings to see your photos.</noscript>
+<script src="app/data.js"></script>
+<script src="app/app.js"></script>
+<script src="app/data/home.js" onerror="FP.problem('app/data/home.js')"></script>
+</body>
+</html>
