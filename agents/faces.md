@@ -1,6 +1,6 @@
 # Lane: faces and subjects
 
-Read CLAUDE.md and CONTRACT.md in full first. The laws in CLAUDE.md are not negotiable.
+Read CONTRACT.md in full first. The rules in its section 0 hold for every lane.
 
 You own `ml/`. You read the previews the pipeline made, never the originals.
 

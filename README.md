@@ -51,8 +51,8 @@ make app                                # build/Family Photos.app
 Until `faces` has run nothing has been checked, so the year and album covers are plain tiles. That is on purpose.
 A big library takes hours the first time. Every step can be stopped and started again.
 
-[docs/SETUP.md](docs/SETUP.md) walks through all of it, including putting the album on somebody else's Mac. You can also
-hand that page to a coding agent and let it do the work.
+[docs/SETUP.md](docs/SETUP.md) walks through all of it, including putting the album on somebody else's Mac. Or open
+this folder in a coding agent and say "set this up for my family": [CLAUDE.md](CLAUDE.md) tells it how.
 
 ## Privacy
 
@@ -83,5 +83,5 @@ The album works without the face models: skip `album.py faces`.
 
 ## Working on it
 
-`make test` runs every test. [CLAUDE.md](CLAUDE.md) has the rules, [CONTRACT.md](CONTRACT.md) the files the parts hand each
+`make test` runs every test. [CONTRACT.md](CONTRACT.md) has the rules and the files the parts hand each
 other, and [agents/](agents/) ready prompts for splitting the work between coding agents.

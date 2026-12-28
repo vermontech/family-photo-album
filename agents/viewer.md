@@ -1,6 +1,6 @@
 # Lane: viewer
 
-Read CLAUDE.md and CONTRACT.md in full first. The laws in CLAUDE.md are not negotiable.
+Read CONTRACT.md in full first. The rules in its section 0 hold for every lane.
 
 You own `viewer/` and nothing else. The page is plain JavaScript, opened from disk in WebKit, with no server and no build step.
 

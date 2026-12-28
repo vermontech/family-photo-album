@@ -8,7 +8,7 @@ time, one per lane. Give each its page, then the task in one or two sentences.
 | [viewer.md](viewer.md) | `viewer/` |
 | [pipeline-and-ship.md](pipeline-and-ship.md) | `pipeline/`, `ship/`, `album.py`, `settings.py` |
 | [faces.md](faces.md) | `ml/` |
-| [set-up-for-my-family.md](set-up-for-my-family.md) | no code: installs and runs it with you |
+| [set-up-for-my-family.md](set-up-for-my-family.md) | no code: sets it up and brings the photos in |
 
 What made the split work:
 

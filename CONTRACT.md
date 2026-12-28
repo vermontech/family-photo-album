@@ -9,7 +9,11 @@ Three lanes: A = `viewer/`, B = `pipeline/` + `ship/`, C = `ml/`. One writer per
 - SITE = `[library] site`: the folder that ships.
 - Every writer: write to a temp name beside the target, then rename. A reader never sees half a file.
 - Every pass: resumable, one line per finished item in a .jsonl. A dropped drive is not a verdict on a picture.
-- Originals are opened for reading only.
+- Originals are opened for reading only. No pass writes in the photo folder or on a drive in `never_write`.
+- Not judged = private (section 6), also on the view-only page. When something fails, it fails towards hidden.
+- A person's answer always wins over a pass: names, "same person", "not the same", hidden, turned (section 9).
+- Tests, demos and screenshots use drawn pictures with STAND-IN on them and invented names, never anything from a real library.
+- Nothing leaves the machine: no telemetry, no hosted model, no lookup by GPS over the network. config.toml, library/ and demo/ stay out of git.
 - Text on the screen is plain English, sentence case. No tool names, no confidence numbers.
 
 ## 1. SITE layout (what ships)
